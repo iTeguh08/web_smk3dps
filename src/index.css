@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Work+Sans:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #1E3A8A;
+  --color-navy-dark: #162D6E;
+  --color-navy-light: #2B4EAF;
+  --color-school-blue: #2563EB;
+  --color-cta: #F97316;
+  --color-cta-hover: #EA6B0A;
+  --color-surface: #F0F6FF;
+  --font-outfit: "Outfit", sans-serif;
+  --font-work: "Work Sans", sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Outfit", system-ui, sans-serif;
+  background-color: #ffffff;
+  color: #0F172A;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  min-width: 320px;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  font-family: "Outfit", system-ui, sans-serif;
+}
