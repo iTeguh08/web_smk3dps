@@ -49,7 +49,7 @@ export default function AboutSection() {
               Wujudkan Potensi Terbaik
             </h2>
 
-            <p className="text-slate-500 text-md sm:text-base leading-relaxed font-[Work_Sans] max-w-xl">
+            <p className="text-slate-500 text-base md:text-lg leading-relaxed font-[Work_Sans] max-w-xl">
               Sejak 1994, SMA Nusantara hadir dengan satu keyakinan: setiap
               anak memiliki potensi luar biasa yang menunggu untuk dikembangkan.
             </p>

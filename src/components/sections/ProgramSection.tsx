@@ -64,28 +64,32 @@ export default function ProgramSection() {
 
           {/* Right: paragraph, left-aligned away from the line */}
           <div className="flex-1 pl-8 md:pl-12 mt-4 md:mt-0">
-            <p className="text-slate-500 text-md sm:text-base leading-relaxed font-[Work_Sans] max-w-sm">
+            <p className="text-slate-500 text-base md:text-lg leading-relaxed font-[Work_Sans] max-w-sm">
               Pilih program yang sesuai dengan minat dan bakat Anda. Kami hadir
               untuk mendukung setiap pilihan dengan fasilitas dan pengajar terbaik.
             </p>
           </div>
         </div>
 
-        {/* Program cards grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
+        {/* Program cards grid
+            Mobile  (<md) : 1 col, card vertical
+            Tablet  (md)  : 2 col, card vertical  — image on top, content below
+            Desktop (lg+) : 2 col, card horizontal — image left, content right
+        */}
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           {programs.map((program) => {
             const Icon = program.icon;
             return (
               <div
                 key={program.title}
-                className="group flex flex-col sm:flex-row gap-0 overflow-hidden rounded-sm shadow-sm hover:shadow-lg border border-slate-100 transition-shadow duration-300 cursor-pointer"
+                className="group flex flex-col lg:flex-row gap-0 overflow-hidden rounded-sm shadow-sm hover:shadow-lg border border-slate-100 transition-shadow duration-300 cursor-pointer"
               >
                 {/* Image */}
-                <div className="relative sm:w-44 shrink-0 overflow-hidden">
+                <div className="relative lg:w-44 shrink-0 overflow-hidden">
                   <img
                     src={program.image}
                     alt={program.alt}
-                    className="w-full h-44 sm:h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                    className="w-full h-52 lg:h-full object-cover group-hover:scale-105 transition-transform duration-500"
                     loading="lazy"
                   />
                   {/* Badge */}

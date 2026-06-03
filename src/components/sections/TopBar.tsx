@@ -1,5 +1,6 @@
 import React from "react";
 import { X } from "lucide-react";
+import { Link } from "react-router-dom";
 
 /* Facebook, LinkedIn, Instagram are not in lucide-react — use minimal brand-accurate SVGs */
 function FacebookIcon() {
@@ -72,14 +73,18 @@ export default function TopBar() {
 
           {/* Right: Utility links — hidden on mobile to keep bar clean */}
           <div className="hidden sm:flex items-center">
-            {["Pengumuman", "Layanan", "Pusat Bantuan"].map((item, i, arr) => (
-              <span key={item} className="flex items-center">
-                <a
-                  href="#"
+            {[
+              { label: "Pengumuman", to: "/berita" },
+              { label: "Layanan", to: "#" },
+              { label: "Pusat Bantuan", to: "#" },
+            ].map((item, i, arr) => (
+              <span key={item.label} className="flex items-center">
+                <Link
+                  to={item.to}
                   className="hover:text-[#1E3A8A] transition-colors duration-200 cursor-pointer px-3 py-1"
                 >
-                  {item}
-                </a>
+                  {item.label}
+                </Link>
                 {i < arr.length - 1 && <span className="text-gray-300">|</span>}
               </span>
             ))}

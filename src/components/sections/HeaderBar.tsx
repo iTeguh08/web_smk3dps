@@ -1,4 +1,5 @@
 import { Mail, Phone, GraduationCap, MonitorSmartphone } from "lucide-react";
+import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 
 export default function HeaderBar() {
@@ -13,7 +14,7 @@ export default function HeaderBar() {
         <div className="flex items-center justify-between h-16 gap-4">
 
           {/* Logo */}
-          <a href="#" className="flex items-center gap-3 cursor-pointer shrink-0">
+          <Link to="/" className="flex items-center gap-3 cursor-pointer shrink-0">
             <div className="w-10 h-10 bg-[#1E3A8A] rounded-full flex items-center justify-center shadow-sm">
               <GraduationCap className="w-5 h-5 text-white" />
             </div>
@@ -25,10 +26,10 @@ export default function HeaderBar() {
                 Sekolah Unggulan
               </p>
             </div>
-          </a>
+          </Link>
 
-          {/* Center: Contact info — desktop only */}
-          <div className="hidden md:flex items-center gap-8">
+          {/* Center: Contact info — large desktop only to avoid cramping on tablets */}
+          <div className="hidden lg:flex items-center gap-8">
             <div className="flex items-center gap-3">
               <div className="w-9 h-9 bg-blue-50 rounded-full flex items-center justify-center shrink-0">
                 <Mail className="w-4 h-4 text-[#1E3A8A]" />

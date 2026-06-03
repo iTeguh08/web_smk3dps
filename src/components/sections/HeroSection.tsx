@@ -58,7 +58,7 @@ export default function HeroSection() {
           </h1>
 
           {/* Sub-text */}
-          <p className="text-blue-100 text-md leading-relaxed mb-7 max-w-lg font-[Work_Sans] border-l-2 border-white/40 pl-4">
+          <p className="text-blue-100 text-md leading-relaxed mb-7 max-w-lg font-[Work_Sans] border-l-1 md:border-l-2 border-white/40 pl-4">
             Selama lebih dari 30 tahun, kami telah membentuk generasi penerus
             bangsa yang berprestasi dan berkarakter kuat.
           </p>

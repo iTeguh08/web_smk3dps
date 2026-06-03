@@ -49,7 +49,7 @@ export default function FeaturesSection() {
 
           {/* Right: paragraph, left-aligned away from the line */}
           <div className="flex-1 pl-8 md:pl-12 mt-4 md:mt-0">
-            <p className="text-slate-500 text-md sm:text-base leading-relaxed font-[Work_Sans] max-w-sm">
+            <p className="text-slate-500 text-base md:text-lg leading-relaxed font-[Work_Sans] max-w-sm">
               Sejak tahun 1994, SMA Nusantara telah mendidik ribuan siswa untuk
               menjadi pemimpin masa depan dan meraih prestasi terbaik.
             </p>

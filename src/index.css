@@ -34,11 +34,113 @@ body {
   min-width: 320px;
 }
 
-a {
-  text-decoration: none;
-  color: inherit;
+@layer base {
+  a {
+    text-decoration: none;
+    color: inherit;
+  }
+
+  button {
+    font-family: "Outfit", system-ui, sans-serif;
+  }
 }
 
-button {
-  font-family: "Outfit", system-ui, sans-serif;
+/* Org chart — desktop only (md+); avoids overriding Tailwind `hidden` on mobile */
+@media (min-width: 768px) {
+  .org-tree {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    overflow-x: auto;
+    padding-bottom: 0.5rem;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .org-tree ul {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    margin: 0;
+    padding: 1.25rem 0 0;
+  }
+
+  .org-tree > ul {
+    flex-direction: column;
+    align-items: center;
+    padding-top: 0;
+  }
+
+  .org-tree li {
+    position: relative;
+    list-style: none;
+    text-align: center;
+    padding: 1.25rem 0.625rem 0;
+  }
+
+  .org-tree > ul > li {
+    padding-top: 0;
+  }
+
+  .org-tree > ul > li::before,
+  .org-tree > ul > li::after {
+    display: none;
+  }
+
+  .org-tree li::before,
+  .org-tree li::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    width: 50%;
+    height: 1.25rem;
+    border-top: 2px solid #1e3a8a;
+  }
+
+  .org-tree li::before {
+    right: 50%;
+  }
+
+  .org-tree li::after {
+    left: 50%;
+    border-left: 2px solid #1e3a8a;
+  }
+
+  .org-tree li:only-child::before,
+  .org-tree li:only-child::after {
+    display: none;
+  }
+
+  .org-tree li:only-child {
+    padding-top: 0;
+  }
+
+  .org-tree li:first-child::before {
+    border: none;
+  }
+
+  .org-tree li:last-child::after {
+    border: none;
+  }
+
+  .org-tree li:last-child::before {
+    border-right: 2px solid #1e3a8a;
+  }
+
+  .org-tree ul ul::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 0;
+    height: 1.25rem;
+    border-left: 2px solid #1e3a8a;
+  }
+
+  .org-tree-node {
+    display: inline-block;
+    position: relative;
+    z-index: 1;
+  }
 }
